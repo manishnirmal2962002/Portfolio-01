@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">MANISH</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-tag">&lt; HELLO WORLD /&gt;</div>
+    <h1 class="hero-name">HI, I'M<br><span>MANISH</span></h1>
+    <p class="hero-role">
+      <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+    </p>
+    <p class="hero-desc">
+      A passionate Frontend web developer building creative, functional, and user-friendly digital experiences with modern web technologies.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-header reveal">
+    <span class="section-tag">// 01 — WHO AM I</span>
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-img-wrap reveal">
+      <div class="about-avatar"><img src="./Manish Nirmal(1).jpg" alt="" style="height: 280px; width: 280px;"></div>
+    </div>
+    <div class="about-info reveal">
+      <h3>Manish</h3>
+      <span class="fresher-badge">// Frontend DEVELOPER</span>
+      <p>I am a motivated and enthusiastic frontend developer with a strong foundation in HTML, CSS, and JavaScript. I love creating visually stunning and interactive web applications that provide great user experiences.</p>
+      <p>Currently looking for opportunities to grow, learn, and contribute to exciting projects as a fresher in the web development world.</p>
+      <div class="about-stats">
+        <div class="stat-box">
+          <span class="stat-num" data-target="8">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="stat-label">Languages</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" data-target="100" data-suffix="%">0</span>
+          <span class="stat-label">Dedication</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-header reveal">
+    <span class="section-tag">// 02 — WHAT I KNOW</span>
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal"><span class="skill-icon">🌐</span><div class="skill-name">HTML5</div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+    <div class="skill-card reveal"><span class="skill-icon">🎨</span><div class="skill-name">CSS3</div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+    <div class="skill-card reveal"><span class="skill-icon">⚡</span><div class="skill-name">JavaScript</div><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+    <div class="skill-card reveal"><span class="skill-icon">📱</span><div class="skill-name">Responsive</div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+    <div class="skill-card reveal"><span class="skill-icon">🔧</span><div class="skill-name">Git/GitHub</div><div class="skill-bar"><div class="skill-fill" data-width="65"></div></div></div>
+    <div class="skill-card reveal"><span class="skill-icon">🎭</span><div class="skill-name">Animations</div><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+    <div class="skill-card reveal"><span class="skill-icon">⚛️</span><div class="skill-name">React.js</div><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+    <div class="skill-card reveal"><span class="skill-icon">🔌</span><div class="skill-name">APIs</div><div class="skill-bar"><div class="skill-fill" data-width="68"></div></div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-header reveal">
+    <span class="section-tag">// 03 — WHAT I BUILT</span>
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="projects-grid">
+
+    <div class="project-card reveal">
+      <span class="project-num">01 / 08</span>
+      <span class="project-icon">🌤️</span>
+      <div class="project-title">Weather App</div>
+      <p class="project-desc">A real-time weather application that fetches live weather data using OpenWeatherMap API. Shows temperature, humidity, wind speed & weather conditions for any city.</p>
+      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">API</span></div>
+      <a href="#" class="project-link">View Project →</a>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-num">02 / 08</span>
+      <span class="project-icon">⏰</span>
+      <div class="project-title">Digital Alarm Clock</div>
+      <p class="project-desc">A fully functional digital clock with alarm feature. Set multiple alarms, snooze functionality, custom alarm sounds, and an elegant digital display.</p>
+      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      <a href="#" class="project-link">View Project →</a>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-num">03 / 08</span>
+      <span class="project-icon">📋</span>
+      <div class="project-title">Faculty Feedback System</div>
+      <p class="project-desc">An interactive feedback portal where students can rate and review faculty. Includes star ratings, comments, anonymous submission & feedback analytics.</p>
+      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">LocalStorage</span></div>
+      <a href="#" class="project-link">View Project →</a>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-num">04 / 08</span>
+      <span class="project-icon">🎵</span>
+      <div class="project-title">MusicMunia Website</div>
+      <p class="project-desc">A music streaming website UI with playlist management, play/pause controls, song progress bar, volume control, and a beautiful music player interface.</p>
+      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      <a href="#" class="project-link">View Project →</a>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-num">05 / 08</span>
+      <span class="project-icon">🎮</span>
+      <div class="project-title">Tic Tac Toe Game</div>
+      <p class="project-desc">A classic Tic Tac Toe game with single-player (vs AI) and multiplayer modes. Features win detection, score tracking, animations, and game restart functionality.</p>
+      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      <a href="#" class="project-link">View Project →</a>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-num">06 / 08</span>
+      <span class="project-icon">🔐</span>
+      <div class="project-title">Password Generator</div>
+      <p class="project-desc">A secure password generator with customizable length, character types (uppercase, lowercase, numbers, symbols), strength indicator, and copy-to-clipboard feature.</p>
+      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      <a href="#" class="project-link">View Project →</a>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-num">07 / 08</span>
+      <span class="project-icon">🛍️</span>
+      <div class="project-title">Shopsy Clone</div>
+      <p class="project-desc">An e-commerce website clone inspired by Flipkart/Shopsy. Features product listing, cart management, search functionality, filters, and a responsive shopping UI.</p>
+      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      <a href="#" class="project-link">View Project →</a>
+    </div>
+
+    <div class="project-card reveal">
+      <span class="project-num">08 / 08</span>
+      <span class="project-icon">✅</span>
+      <div class="project-title">To-Do List App</div>
+      <p class="project-desc">A feature-rich task management app with add/delete/edit tasks, categories, priority levels, due dates, local storage persistence, and smooth animations.</p>
+      <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">LocalStorage</span></div>
+      <a href="#" class="project-link">View Project →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-header reveal">
+    <span class="section-tag">// 04 — LET'S CONNECT</span>
+    <h2 class="section-title">Contact <span>Me</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="contact-wrap">
+    <p>I'm open to internships, freelance work, and full-time opportunities. Let's build something amazing together!</p>
+    <div class="contact-grid reveal">
+      <div class="contact-item">
+        <span class="contact-item-icon">📧</span>
+        <div class="contact-item-text">
+          <span class="contact-item-label">EMAIL</span>
+          <div class="contact-item-val">manishnirmal2962002@gmail.com</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item-icon">📱</span>
+        <div class="contact-item-text">
+          <span class="contact-item-label">PHONE</span>
+          <div class="contact-item-val">+91 9425686295</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item-icon">💼</span>
+        <div class="contact-item-text">
+          <span class="contact-item-label">LINKEDIN</span>
+          <div class="contact-item-val">https://www.linkedin.com/in/manish-nirmal-satna/</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-item-icon">🐱</span>
+        <div class="contact-item-text">
+          <span class="contact-item-label">GITHUB</span>
+          <div class="contact-item-val">https://github.com/manishnirmal2962002</div>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>YOUR NAME</label>
+          <input type="text" placeholder="Enter your name" required />
+        </div>
+        <div class="form-group">
+          <label>YOUR EMAIL</label>
+          <input type="email" placeholder="Enter your email" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>SUBJECT</label>
+        <input type="text" placeholder="What's this about?" required />
+      </div>
+      <div class="form-group">
+        <label>MESSAGE</label>
+        <textarea placeholder="Write your message..." required></textarea>
+      </div>
+      <div style="text-align:center;">
+        <button type="submit" class="btn-primary" id="submitBtn">SEND MESSAGE</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">MANISH</div>
+  <p>Designed & Built with <span>♥</span> by <span>Manish</span> &nbsp;|&nbsp;  Frontend Developer</p>
+  <p style="margin-top:8px; font-size:0.8rem; opacity:0.5;">© 2025 Manish. All rights reserved.</p>
+</footer>
+<script src="./script.js"></script>
+    
+</body>
+</html>
